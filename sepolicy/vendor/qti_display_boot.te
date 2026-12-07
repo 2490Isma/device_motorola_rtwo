@@ -1,0 +1,1 @@
+dontaudit qti_display_boot debug_prop:property_service set;

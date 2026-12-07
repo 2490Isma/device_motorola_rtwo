@@ -1,0 +1,2 @@
+allow vendor_ssgtzd vendor_qtrsdkservice_service:service_manager find;
+binder_call(vendor_ssgtzd, vendor_qcc_trd_2)

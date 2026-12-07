@@ -1,0 +1,1 @@
+allow vendor_mmi_boot proc_cmdline:file r_file_perms;

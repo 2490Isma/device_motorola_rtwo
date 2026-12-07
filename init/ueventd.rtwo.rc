@@ -1,0 +1,43 @@
+# Audio
+/dev/msm_lsm_cdev         0660   system     audio
+
+# Camera
+/dev/hdmi_bdg_irq_handler 0660   system     camera
+/dev/laser                0660   system     camera
+
+# CEC
+/dev/cec*                                            0660    system  system
+/sys/devices/platform/soc/984000.i2c/i2c-0/0-002b    get_hpd_stat    0660   system   system
+
+# Fingerprint
+/sys/class/fingerprint/fpc1020                        nav         0440    system    system
+/sys/class/fingerprint/fpc1020                        irq         0440    system    system
+/sys/class/fingerprint/fpc1020                        irq_cnt     0440    system    system
+/sys/class/fingerprint/fpc1020                        dev_enable  0220    system    system
+/sys/class/fingerprint/fpc1020                        vendor      0444    system    system
+/sys/devices/platform/soc/soc\:fpc_fpc1020            irq         0440    system    system
+/sys/devices/platform/soc/soc\:fpc_fpc1020            irq_cnt     0440    system    system
+/sys/devices/platform/soc/soc\:fpc_fpc1020            dev_enable  0220    system    system
+
+# HID
+/dev/hidraw*              0660    uhid       uhid
+
+# Input
+/sys/devices/virtual/input/input*                     timing_budget    0660  system   input
+
+# Misc / Rawdump
+/dev/block/platform/soc/1d84000.ufshc/by-name/misc    0660   root       system
+/dev/block/platform/soc/1d84000.ufshc/by-name/rawdump 0660   root       system
+
+# Touchscreen
+/sys/class/touchscreen/*                              double_tap_enabled    0664    system  system
+/sys/class/touchscreen/*                              double_tap_pressed    0664    system  system
+/sys/class/touchscreen/*                              udfps_enabled         0664    system  system
+/sys/class/touchscreen/*                              udfps_pressed         0664    system  system
+/sys/devices/platform/soc/*.spi/spi_master/spi0/spi0.*/touchscreen/*    double_tap_enabled    0664    system  system
+/sys/devices/platform/soc/*.spi/spi_master/spi0/spi0.*/touchscreen/*    double_tap_pressed    0664    system  system
+/sys/devices/platform/soc/*.spi/spi_master/spi0/spi0.*/touchscreen/*    udfps_enabled         0664    system  system
+/sys/devices/platform/soc/*.spi/spi_master/spi0/spi0.*/touchscreen/*    udfps_pressed         0664    system  system
+
+# UWB
+/dev/uci                  0660    uwb         uwb

@@ -1,0 +1,2 @@
+dontaudit kernel device:dir { add_name remove_name write };
+dontaudit kernel device:{ blk_file chr_file } { create getattr setattr unlink };

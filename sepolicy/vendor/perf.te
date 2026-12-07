@@ -1,0 +1,2 @@
+dontaudit domain vendor_hal_perf2_service:service_manager find;
+dontaudit appdomain vendor_hal_perf_default:binder call;

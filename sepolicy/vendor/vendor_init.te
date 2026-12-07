@@ -1,0 +1,2 @@
+allow vendor_init vendor_proc_swappiness:file w_file_perms;
+set_prop(vendor_init, vendor_persist_camera_prop)

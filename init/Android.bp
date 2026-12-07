@@ -1,0 +1,109 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+prebuilt_etc {
+    name: "fstab.qcom",
+    src: "fstab.qcom",
+    vendor: true,
+    vendor_ramdisk_available: true,
+}
+
+prebuilt_etc {
+    name: "fstab.qcom.zram",
+    src: "fstab.qcom.zram",
+    vendor: true,
+}
+
+prebuilt_etc {
+    name: "init.mmi.charge_only.rc",
+    src: "init.mmi.charge_only.rc",
+    sub_dir: "init/hw",
+    vendor: true,
+}
+
+prebuilt_etc {
+    name: "init.mmi.chipset.rc",
+    src: "init.mmi.chipset.rc",
+    sub_dir: "init/hw",
+    vendor: true,
+}
+
+prebuilt_etc {
+    name: "init.mmi.overlay.rc",
+    src: "init.mmi.overlay.rc",
+    sub_dir: "init/hw",
+    vendor: true,
+}
+
+prebuilt_etc {
+    name: "init.mmi.rc",
+    src: "init.mmi.rc",
+    sub_dir: "init/hw",
+    vendor: true,
+}
+
+prebuilt_etc {
+    name: "init.recovery.moto.rc",
+    src: "init.recovery.moto.rc",
+    sub_dir: "init",
+    recovery: true,
+}
+
+prebuilt_etc {
+    name: "init.rtwo.debug.rc",
+    src: "init.rtwo.debug.rc",
+    sub_dir: "init",
+    system_ext_specific: true,
+}
+
+prebuilt_root {
+    name: "init.system.qcom.rc",
+    filename: "init.qcom.rc",
+    src: "init.system.qcom.rc",
+    install_in_root: true,
+}
+
+prebuilt_etc {
+    name: "init.target.rc",
+    src: "init.target.rc",
+    sub_dir: "init/hw",
+    vendor: true,
+}
+
+prebuilt_etc {
+    name: "ueventd.rtwo.rc",
+    filename: "ueventd.rc",
+    src: "ueventd.rtwo.rc",
+    device_specific: true,
+}
+
+sh_binary {
+    name: "init.mmi.bootanim.sh",
+    src: "init.mmi.bootanim.sh",
+}
+
+sh_binary {
+    name: "init.mmi.boot.sh",
+    src: "init.mmi.boot.sh",
+    vendor: true,
+}
+
+sh_binary {
+    name: "init.mmi.cap.sh",
+    src: "init.mmi.cap.sh",
+    vendor: true,
+}
+
+sh_binary {
+    name: "init.mmi.touch.sh",
+    src: "init.mmi.touch.sh",
+    vendor: true,
+}
+
+sh_binary {
+    name: "init.oem.hw.sh",
+    src: "init.oem.hw.sh",
+    vendor: true,
+}

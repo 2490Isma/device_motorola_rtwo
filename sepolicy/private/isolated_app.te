@@ -1,0 +1,2 @@
+dontaudit isolated_app app_data_file:file setattr;
+dontaudit isolated_app vendor_default_prop:file { getattr map open };

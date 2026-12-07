@@ -1,0 +1,2 @@
+dontaudit untrusted_app_all { block_device sysfs_block }:dir search;
+dontaudit untrusted_app_all userdata_block_device:blk_file getattr;

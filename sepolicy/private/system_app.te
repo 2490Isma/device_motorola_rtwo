@@ -1,0 +1,5 @@
+hal_client_domain(system_app, hal_bootctl)
+hal_client_domain(system_app, hal_camera)
+hal_client_domain(system_app, hal_gnss)
+hal_client_domain(system_app, hal_health)
+hal_client_domain(system_app, hal_identity)

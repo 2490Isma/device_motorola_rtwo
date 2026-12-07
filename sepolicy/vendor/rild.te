@@ -1,0 +1,2 @@
+allow rild vendor_persist_mdm_file:file create_file_perms;
+get_prop(rild, vendor_qc_aon_prop)
