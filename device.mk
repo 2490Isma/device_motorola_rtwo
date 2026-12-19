@@ -433,3 +433,6 @@ $(call inherit-product, vendor/motorola/rtwo/rtwo-vendor.mk)
 # Dolby Atmos (LunarisDolby + DAX)
 DOLBY_PATH := hardware/dolby
 $(call inherit-product, hardware/dolby/dolby.mk)
+
+# ART / dexpreopt
+PRODUCT_DEX_PREOPT_DEFAULT_COMPILER_FILTER := speed-profile
